@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.58",
-    "release_date":  "2026-11-12",
+    "version":  "0.1.59",
+    "release_date":  "2026-11-19",
     "channel":  "stable",
-    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.58/Panoplus_Setup.exe",
-    "checksum_sha256":  "870fd6b314798eecbc1ac5e802903dc775670bc7fa04bb1c706c408a87103f97",
+    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.59/Panoplus_Setup.exe",
+    "checksum_sha256":  "5499fcf5e8d4547cd1904f1bd2d787aa03afff3b84ad3759dbda218ca99c88f0",
     "release_notes":  {
-                          "tr":  "Çizim okuma iyileştirildi: antet, hesap notları ve lejant artık cihaz sayılmıyor; bara çıkışlarında yalnızca akım değeri yazılı cihazlar okunuyor; kompanzasyon kademeleri, ölçü aletleri, akım trafoları, sinyal lambaları ve iki satıra bölünmüş cihaz yazıları doğru birleştiriliyor; kablo tipleri (H07V, XLPE, NYFGBY ve benzerleri) ve AutoCAD Electrical çizimlerindeki termik, zaman rölesi ve kontaktör etiketleri daha iyi tanınıyor.",
+                          "tr":  "Bakır bara hesabı eklendi: akım tablosuna göre kesit, çoklu bara, kısa devre kontrolü ve bara aksesuarları (cıvata, makaron, mesnet) ile 4 m standart boy tedarik hesabı. Çizim okuma iyileştirildi: eğri harfli otomatik sigortalar (1x16A C, C16A 6kA), akım trafosu adetleri, TMŞ ve kaçak akım rölesi yazıları doğru okunuyor; kompanzasyon kademelerinde sigorta ve kontaktörler ayrı sayılıyor, reaktif güç rölesi ve akım trafoları iki kez sayılmıyor; antetteki adres, toplam kondansatör gücü notu ve lejant sembolleri artık cihaz sayılmıyor.",
                           "en":  ""
                       }
 }
