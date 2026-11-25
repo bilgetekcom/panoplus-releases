@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.60",
-    "release_date":  "2026-11-23",
+    "version":  "0.1.61",
+    "release_date":  "2026-11-25",
     "channel":  "stable",
-    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.60/Panoplus_Setup.exe",
-    "checksum_sha256":  "ef0a45cdb4ed746757d6f0bbe78444691978260eb4c8b08460d19446b0bd10cb",
+    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.61/Panoplus_Setup.exe",
+    "checksum_sha256":  "9391c4d3138355a80e32f4277910b1ea8e5945cbcf1bb6eb20888c3be5f62683",
     "release_notes":  {
-                          "tr":  "Güneş Kilit logosu ana ekrandan, açılış kartından ve Hakkında penceresinden kaldırıldı. Çizim açıkken Panoplus kapatıldığında programın arka planda açık kalıp bir daha açılmaması düzeltildi. Tek hat ve pano görünümleri dosyası artık AutoCAD 2007 biçimindeki çizimlerde de DWG olarak yazılıyor ve tablo ya da kılavuz çizgisi içeren çizimlerde AutoCAD\u0027de sorunsuz açılıyor; büyük çizimlerde bu dosya çok daha hızlı hazırlanıyor. Çizimde aynı adı taşıyan iki pano artık ayrı adlarla listeleniyor, malzeme listeleri doğru panoya yazılıyor. Tüm çıktıları kaydet düğmesi pano listesinin üstüne alındı. Lisans sunucusu bir anahtarı iptal edilmiş bildirdiğinde sağ üstteki rozet ve lisans penceresi bunu gösteriyor.",
-                          "en":  ""
+                          "tr":  "Çekirdek kod ve metin koruması sertleştirildi.",
+                          "en":  "Hardened core code and string protection."
                       }
 }
