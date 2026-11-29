@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.62",
+    "version":  "0.1.63",
     "release_date":  "2026-11-29",
     "channel":  "stable",
-    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.62/Panoplus_Setup.exe",
-    "checksum_sha256":  "97d99d0db8262bdb225db4c035fd0bd8951ddfa66ebc49564e09ee1658d7afbf",
+    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.63/Panoplus_Setup.exe",
+    "checksum_sha256":  "b0ec33eb18271480fe54ff5706c4d1b39cc7b459c5d102931f4ba090404c8325",
     "release_notes":  {
-                          "tr":  "Sayım iyileştirmeleri: motor koruma şalteri, ATS, RCCB ve parafudr yazımları, eğri ve kA, açtırma ünitesi (LSI/LSIG), akım trafosu VA ve sınıfı okunuyor. Gizli ve dondurulmuş katmanlar sayılmıyor. OG hücrelerindeki şalt cihazları ve VCB kesiciler sayılıyor. Hesap ve şema başlıkları pano adı sanılmıyor.",
-                          "en":  "Counting improvements: motor protection switches, ATS, RCCB and surge protector notations, curve and kA, trip units (LSI/LSIG), CT burden and class. Hidden and frozen layers are not counted. Medium-voltage cell switchgear and VCB breakers are counted. Calculation and diagram titles are no longer taken as panel names."
+                          "tr":  "OG hücreleri çizimden okunuyor: ayırıcı ve yük ayırıcı, kesici, topraklama ayırıcısı ve OG sigorta sembolleri, hücre değerleriyle birlikte sayılıyor. Güç trafosu (kVA ve gerilim oranı) ve aşırı akım koruma rölesi de listeye giriyor. AG panolarındaki sayım değişmedi.",
+                          "en":  "Medium-voltage cells are read from the drawing: disconnector and load-break switch, breaker, earthing switch and MV fuse symbols are counted with the cell ratings. Power transformers (kVA and voltage ratio) and overcurrent protection relays are listed too. Low-voltage panel counts are unchanged."
                       }
 }
