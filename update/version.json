@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.61",
-    "release_date":  "2026-11-25",
+    "version":  "0.1.62",
+    "release_date":  "2026-11-29",
     "channel":  "stable",
-    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.61/Panoplus_Setup.exe",
-    "checksum_sha256":  "9391c4d3138355a80e32f4277910b1ea8e5945cbcf1bb6eb20888c3be5f62683",
+    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.62/Panoplus_Setup.exe",
+    "checksum_sha256":  "97d99d0db8262bdb225db4c035fd0bd8951ddfa66ebc49564e09ee1658d7afbf",
     "release_notes":  {
-                          "tr":  "Çekirdek kod ve metin koruması sertleştirildi.",
-                          "en":  "Hardened core code and string protection."
+                          "tr":  "Sayım iyileştirmeleri: motor koruma şalteri, ATS, RCCB ve parafudr yazımları, eğri ve kA, açtırma ünitesi (LSI/LSIG), akım trafosu VA ve sınıfı okunuyor. Gizli ve dondurulmuş katmanlar sayılmıyor. OG hücrelerindeki şalt cihazları ve VCB kesiciler sayılıyor. Hesap ve şema başlıkları pano adı sanılmıyor.",
+                          "en":  "Counting improvements: motor protection switches, ATS, RCCB and surge protector notations, curve and kA, trip units (LSI/LSIG), CT burden and class. Hidden and frozen layers are not counted. Medium-voltage cell switchgear and VCB breakers are counted. Calculation and diagram titles are no longer taken as panel names."
                       }
 }
