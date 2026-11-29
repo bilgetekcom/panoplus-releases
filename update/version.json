@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.63",
+    "version":  "0.1.64",
     "release_date":  "2026-11-29",
     "channel":  "stable",
-    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.63/Panoplus_Setup.exe",
-    "checksum_sha256":  "b0ec33eb18271480fe54ff5706c4d1b39cc7b459c5d102931f4ba090404c8325",
+    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.64/Panoplus_Setup.exe",
+    "checksum_sha256":  "196d9eea7d78f13ee0bf936ee682a7b8c06e7afb35fdc90a8786057d803babd0",
     "release_notes":  {
-                          "tr":  "OG hücreleri çizimden okunuyor: ayırıcı ve yük ayırıcı, kesici, topraklama ayırıcısı ve OG sigorta sembolleri, hücre değerleriyle birlikte sayılıyor. Güç trafosu (kVA ve gerilim oranı) ve aşırı akım koruma rölesi de listeye giriyor. AG panolarındaki sayım değişmedi.",
-                          "en":  "Medium-voltage cells are read from the drawing: disconnector and load-break switch, breaker, earthing switch and MV fuse symbols are counted with the cell ratings. Power transformers (kVA and voltage ratio) and overcurrent protection relays are listed too. Low-voltage panel counts are unchanged."
+                          "tr":  "Çizimde bir cihaza tıklayınca soldaki liste o malzeme satırına gidiyor. Güncelleme indirilirken ilerleme tüm ekranda gösteriliyor; yavaş internette indirme artık yarıda kesilmiyor. Ürün kütüphanesinde ekleme formu ikinci kez açılınca programın kapanması düzeltildi. Açılıştaki firma bilgileri düğmesi Diğer menüsüne alındı.",
+                          "en":  "Clicking a device in the drawing scrolls the list on the left to its material row. Update download progress is shown on the whole screen; slow connections no longer cut the download short. Fixed a crash when the product library add form was opened a second time. The company details button on the start screen moved to the More menu."
                       }
 }
