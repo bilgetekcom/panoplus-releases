@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.64",
-    "release_date":  "2026-11-29",
+    "version":  "0.1.65",
+    "release_date":  "2026-12-18",
     "channel":  "stable",
-    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.64/Panoplus_Setup.exe",
-    "checksum_sha256":  "196d9eea7d78f13ee0bf936ee682a7b8c06e7afb35fdc90a8786057d803babd0",
+    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.65/Panoplus_Setup.exe",
+    "checksum_sha256":  "db3dd57191a157637e9e3122e613900f52468accbe37a42d1ad94106a865405c",
     "release_notes":  {
-                          "tr":  "Çizimde bir cihaza tıklayınca soldaki liste o malzeme satırına gidiyor. Güncelleme indirilirken ilerleme tüm ekranda gösteriliyor; yavaş internette indirme artık yarıda kesilmiyor. Ürün kütüphanesinde ekleme formu ikinci kez açılınca programın kapanması düzeltildi. Açılıştaki firma bilgileri düğmesi Diğer menüsüne alındı.",
-                          "en":  "Clicking a device in the drawing scrolls the list on the left to its material row. Update download progress is shown on the whole screen; slow connections no longer cut the download short. Fixed a crash when the product library add form was opened a second time. The company details button on the start screen moved to the More menu."
+                          "tr":  "Pano adı çerçevenin içinde yazan çizimlerde pano artık tanınıyor. Orta gerilim hücre cihazları alçak gerilim panolarına konmuyor, kendi hücre grubunda hücre ölçüleriyle listeleniyor; hücre kapağındaki kumanda yazıları cihaz sayılmıyor. Ana bara en büyük kompakt şaltere göre seçiliyor ve ana şalterden küçük çıkmıyor. Türü yazılmamış büyük şalterler kompakt şalter sayılıyor. Kesicilerin kısa devre kesme değerleri ayrı okunuyor. Sayım ve pano kararında başka düzeltmeler de var.",
+                          "en":  "Panels are now recognised when the panel name is written inside the frame. Medium voltage cell devices are no longer placed in low voltage panels; they are listed in their own cell group with cell dimensions, and operating labels on cell doors are not counted as devices. The main busbar is sized by the largest moulded case breaker and is never smaller than the main breaker. Large breakers without a written type are counted as moulded case breakers. Breaking capacity values are read separately. Further fixes to counting and panel decisions."
                       }
 }
