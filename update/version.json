@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.65",
-    "release_date":  "2026-12-18",
+    "version":  "0.2.0",
+    "release_date":  "2026-12-24",
     "channel":  "stable",
-    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.1.65/Panoplus_Setup.exe",
-    "checksum_sha256":  "db3dd57191a157637e9e3122e613900f52468accbe37a42d1ad94106a865405c",
+    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.2.0/Panoplus_Setup.exe",
+    "checksum_sha256":  "120e666f6325760de4f36346a266447ddb23a047aac23a0675ca4f1c5a00d6ea",
     "release_notes":  {
-                          "tr":  "Pano adı çerçevenin içinde yazan çizimlerde pano artık tanınıyor. Orta gerilim hücre cihazları alçak gerilim panolarına konmuyor, kendi hücre grubunda hücre ölçüleriyle listeleniyor; hücre kapağındaki kumanda yazıları cihaz sayılmıyor. Ana bara en büyük kompakt şaltere göre seçiliyor ve ana şalterden küçük çıkmıyor. Türü yazılmamış büyük şalterler kompakt şalter sayılıyor. Kesicilerin kısa devre kesme değerleri ayrı okunuyor. Sayım ve pano kararında başka düzeltmeler de var.",
-                          "en":  "Panels are now recognised when the panel name is written inside the frame. Medium voltage cell devices are no longer placed in low voltage panels; they are listed in their own cell group with cell dimensions, and operating labels on cell doors are not counted as devices. The main busbar is sized by the largest moulded case breaker and is never smaller than the main breaker. Large breakers without a written type are counted as moulded case breakers. Breaking capacity values are read separately. Further fixes to counting and panel decisions."
+                          "tr":  "Panoplus baştan yenilendi ve web sürümüyle aynı beş adıma geçti: Malzeme, Ürünler, Pano yerleşimi, Fiyat, Çıktılar. Çizimleriniz, malzeme listeleriniz ve fiyatlarınız artık bilgisayarınızda kalıyor, bize gönderilmiyor. Pano yerleşimini sürükleyip bırakarak düzenleyebilir, kendi fiyat listenizi Excel dosyasından yükleyip iskontonuzu girerek PDF ve Excel teklif alabilirsiniz. Projeleriniz, firma bilgileriniz, iskontolarınız, kendi fiyatlarınız ve lisansınız güncellemede korunur.",
+                          "en":  "Panoplus has been rebuilt around the same five steps as the web version: Materials, Products, Panel layout, Pricing, Outputs. Your drawings, material lists and prices now stay on your computer and are not sent to us. You can rearrange the panel layout by drag and drop, import your own price list from Excel, enter your discounts and export the quote as PDF or Excel. Your projects, company details, discounts, own prices and license are kept when you update."
                       }
 }
