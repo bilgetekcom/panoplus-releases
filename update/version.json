@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.0",
+    "version":  "0.3.0",
     "release_date":  "2026-12-24",
     "channel":  "stable",
-    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.2.0/Panoplus_Setup.exe",
-    "checksum_sha256":  "120e666f6325760de4f36346a266447ddb23a047aac23a0675ca4f1c5a00d6ea",
+    "download_url":  "https://github.com/bilgetekcom/panoplus-releases/releases/download/v0.3.0/Panoplus_Setup.exe",
+    "checksum_sha256":  "dc32a183912676a0ef808fe80ed2bd99fe7e6d41987aa3ba1b94fb0e2cb81368",
     "release_notes":  {
-                          "tr":  "Panoplus baştan yenilendi ve web sürümüyle aynı beş adıma geçti: Malzeme, Ürünler, Pano yerleşimi, Fiyat, Çıktılar. Çizimleriniz, malzeme listeleriniz ve fiyatlarınız artık bilgisayarınızda kalıyor, bize gönderilmiyor. Pano yerleşimini sürükleyip bırakarak düzenleyebilir, kendi fiyat listenizi Excel dosyasından yükleyip iskontonuzu girerek PDF ve Excel teklif alabilirsiniz. Projeleriniz, firma bilgileriniz, iskontolarınız, kendi fiyatlarınız ve lisansınız güncellemede korunur.",
-                          "en":  "Panoplus has been rebuilt around the same five steps as the web version: Materials, Products, Panel layout, Pricing, Outputs. Your drawings, material lists and prices now stay on your computer and are not sent to us. You can rearrange the panel layout by drag and drop, import your own price list from Excel, enter your discounts and export the quote as PDF or Excel. Your projects, company details, discounts, own prices and license are kept when you update."
+                          "tr":  "PDF tek hat şemaları artık doğrudan bilgisayarda okunur: çok sayfalı dosyalarda sayfa seçimi (en fazla 10 sayfa), vektör, SHX ve taranmış çizimler için yerel OCR ile orijinal PDF görüntüleyici. IEC etiketli şemalar, bölmeli pano çerçeveleri, *MODEL_SPACE DWG açılış hatası ve sayım düzeltmeleri eklendi.",
+                          "en":  "PDF single-line diagrams are now processed locally: page selection (up to 10 pages), vector/SHX extraction, local ONNX OCR for scanned drawings, and original PDF viewer. Includes IEC tag association, divided panel frame splitting, *MODEL_SPACE DWG fix, and counting improvements."
                       }
 }
