@@ -1,4 +1,3 @@
-# DwgTakeoff Releases
+# Panoplus
 
-DwgTakeoff surumleri ve otomatik guncelleme feed kaynagi.
-Feed: https://bilgetekcom.github.io/dwgtakeoff-releases/update/version.json
+Panoplus Windows kurulum dosyaları. Ürün bilgisi: https://bilgetek.com/tr/panoplus/
